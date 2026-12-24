@@ -1,0 +1,21 @@
+
+@import "tailwindcss";
+
+/* Enable class-based dark mode */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Active Navigation Link */
+.active {
+    background-color: #FF6B35;
+    color: #FFFFFF;
+}
+
+/* Smooth Theme Transition */
+* {
+    transition-property: background-color, border-color, color;
+    transition-duration: 200ms;
+}
+
+
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
